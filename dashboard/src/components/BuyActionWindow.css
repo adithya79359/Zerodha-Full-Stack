@@ -1,0 +1,123 @@
+.order-window .header {
+  padding: 20px 24px;
+  background: #4184f3;
+  color: white;
+}
+
+.order-window .sell-header {
+  background: #c84922;
+}
+
+.order-window .header h3 {
+  margin: 0 0 8px;
+  color: white;
+  font-size: 1.1rem;
+}
+
+.order-window .header p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.order-window .regular-order {
+  padding: 24px;
+}
+
+.order-window .inputs {
+  display: flex;
+  gap: 20px;
+}
+
+.order-window fieldset {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+.order-window legend {
+  padding: 0 5px;
+  font-size: 0.9rem;
+}
+
+.order-window input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px;
+  border: 0;
+  padding: 8px;
+  font: inherit;
+}
+
+.order-window .buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 24px;
+  background: #f5f5f5;
+}
+
+.order-window .buttons span {
+  font-size: 0.9rem;
+}
+
+.order-window .btn {
+  border: 0;
+  margin: 0 0 0 8px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.order-window .btn-blue {
+  background: #4184f3;
+}
+
+.order-window .btn-sell {
+  background: #c84922;
+}
+
+.order-window .btn-grey {
+  background: #ddd;
+  color: #333;
+}
+
+.order-window .btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.order-window .order-error {
+  margin-top: 16px;
+  color: #a52819;
+}
+
+.order-notice {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  max-width: calc(100vw - 80px);
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #edf7ee;
+  color: #245b2b;
+  border: 1px solid #a2c9a7;
+  border-radius: 4px;
+  box-shadow: 0 3px 12px #0002;
+}
+
+.order-notice a {
+  color: #245b2b;
+}
+
+.order-notice button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
